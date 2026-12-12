@@ -87,17 +87,25 @@ const Home = () => {
         <Section title="Career">
           <div className="flex flex-col gap-4">
             <ExperienceCard
-              company="Software Engineer"
-              jobTitle="ADP"
-              datePeriod="2025 - Current"
-              icon="code.svg"
-            />
-            <ExperienceCard
-              company="Associate Software Engineer"
-              jobTitle="ADP"
-              datePeriod="2024 - 2025"
-              icon="code.svg"
-            />
+              company="ADP"
+              jobTitle="Multiple Roles"
+              datePeriod="2024 - Current"
+              icon="code.svg">
+              <ol className="relative ml-2 border-l border-light-grey pl-6">
+                <li className="relative mb-4 last:mb-0">
+                  <div className="relative before:absolute before:-left-[1.9rem] before:top-1/2 before:h-3 before:w-3 before:-translate-y-1/2 before:rounded-full before:border-2 before:border-light-blue before:bg-medium-grey">
+                    <p className="font-bold">Software Engineer</p>
+                    <p className="font-medium text-placeholder-grey">2025 - Current</p>
+                  </div>
+                </li>
+                <li className="relative mb-4 last:mb-0">
+                  <div className="relative before:absolute before:-left-[1.9rem] before:top-1/2 before:h-3 before:w-3 before:-translate-y-1/2 before:rounded-full before:border-2 before:border-light-blue before:bg-medium-grey">
+                    <p className="font-bold">Associate Software Engineer</p>
+                    <p className="font-medium text-placeholder-grey">2024 - 2025</p>
+                  </div>
+                </li>
+              </ol>
+            </ExperienceCard>
             <ExperienceCard
               company="Junior Web Developer"
               jobTitle="QV Systems"

@@ -67,30 +67,42 @@ const CV = () => {
       <Section title="Experience">
         <div className="mt-7 flex flex-col gap-4">
           <ExperienceCard
-            jobTitle="ADP"
-            company="Software Engineer"
-            datePeriod="2025 - Current"
+            jobTitle="Multiple Roles"
+            company="ADP"
+            datePeriod="2024 - Current"
             icon="code.svg">
-            <BulletedList
-              items={[
-                "Delivering full-stack multi-country payroll solutions in collaboration with global teams.",
-                "Extending API capabilities with advanced monitoring, remote logging configuration and analytics.",
-                "Developing and maintaining APIs using C# to ensure secure and efficient data handling for payroll processing."
-              ]}
-            />
-          </ExperienceCard>
-          <ExperienceCard
-            jobTitle="ADP"
-            company="Associate Software Engineer"
-            datePeriod="2024 - 2025"
-            icon="code.svg">
-            <BulletedList
-              items={[
-                "Delivered scalable infrastructure using AWS to support the continuous integration and deployment of cloud services.",
-                "Built reusable Web Components with TypeScript to support dynamic and accessible user interfaces.",
-                "Further developed tooling and documentation to enhance team efficiency and knowledge sharing."
-              ]}
-            />
+            <ol className="relative ml-2 border-l border-light-grey pl-6">
+              <li className="relative mb-4 last:mb-0">
+                <div className="relative before:absolute before:-left-[1.9rem] before:top-1/2 before:h-3 before:w-3 before:-translate-y-1/2 before:rounded-full before:border-2 before:border-light-blue before:bg-medium-grey">
+                  <p className="font-bold">Software Engineer</p>
+                  <p className="font-medium text-placeholder-grey">2025 - Current</p>
+                </div>
+                <div className="mt-2">
+                  <BulletedList
+                    items={[
+                      "Delivering full-stack multi-country payroll solutions in collaboration with global teams.",
+                      "Extending API capabilities with advanced monitoring, remote logging configuration and analytics.",
+                      "Developing and maintaining APIs using C# to ensure secure and efficient data handling for payroll processing."
+                    ]}
+                  />
+                </div>
+              </li>
+              <li className="relative mb-4 last:mb-0">
+                <div className="relative before:absolute before:-left-[1.9rem] before:top-1/2 before:h-3 before:w-3 before:-translate-y-1/2 before:rounded-full before:border-2 before:border-light-blue before:bg-medium-grey">
+                  <p className="font-bold">Associate Software Engineer</p>
+                  <p className="font-medium text-placeholder-grey">2024 - 2025</p>
+                </div>
+                <div className="mt-2">
+                  <BulletedList
+                    items={[
+                      "Delivered scalable infrastructure using AWS to support the continuous integration and deployment of cloud services.",
+                      "Built reusable Web Components with TypeScript to support dynamic and accessible user interfaces.",
+                      "Further developed tooling and documentation to enhance team efficiency and knowledge sharing."
+                    ]}
+                  />
+                </div>
+              </li>
+            </ol>
           </ExperienceCard>
           <ExperienceCard
             jobTitle="QV Systems"

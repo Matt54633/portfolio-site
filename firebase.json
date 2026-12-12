@@ -34,39 +34,6 @@
       ]
     },
     {
-      "target": "54633-notes",
-      "public": "sub-domains/notes-site",
-      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-      "rewrites": [
-        {
-          "source": "**",
-          "destination": "/index.html"
-        }
-      ]
-    },
-    {
-      "target": "54633-play",
-      "public": "sub-domains/play-site",
-      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-      "rewrites": [
-        {
-          "source": "**",
-          "destination": "/index.html"
-        }
-      ]
-    },
-    {
-      "target": "54633-portal",
-      "public": "sub-domains/portal-site",
-      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-      "rewrites": [
-        {
-          "source": "**",
-          "destination": "/index.html"
-        }
-      ]
-    },
-    {
       "target": "54633-pdf",
       "public": "sub-domains/pdf-site/dist",
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
