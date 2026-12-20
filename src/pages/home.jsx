@@ -20,9 +20,6 @@ const Home = () => {
   return (
     <div>
       <Navbar />
-      <div className="flex justify-center">
-        <Menu refs={{ aboutRef, skillsRef, experienceRef, workRef, contactRef }} />
-      </div>
       <div ref={aboutRef}>
         <Hero />
 
@@ -54,10 +51,10 @@ const Home = () => {
             "Web Components",
             "MSSQL",
             "Node.js",
-            "Stencil",
             "Firebase",
             "Splunk",
-            "Jira"
+            "SDD",
+            "ADLC",
           ]}
           colours={[
             "primary-blue",
@@ -77,7 +74,7 @@ const Home = () => {
             "orange",
             "orange",
             "pink",
-            "pink"
+            "pink",
           ]}
         />
         </Section>
@@ -132,8 +129,8 @@ const Home = () => {
                 description="Designed, developed and deployed a brand new website and branding package for a local mechanic."
                 href="https://mobilecarmechanic.net">
                 <SkillList
-                  skills={["HTML", "CSS", "JS"]}
-                  colours={["primary-blue", "primary-blue", "primary-blue"]}
+                  skills={["HTML", "CSS", "JavaScript"]}
+                  colours={["green", "green", "primary-blue"]}
                 />
               </WorkCard>
               <WorkCard
@@ -143,7 +140,7 @@ const Home = () => {
                 >
                 <SkillList
                   skills={["React", "Firebase"]}
-                  colours={["green", "red"]}
+                  colours={["orange", "orange"]}
                 />
               </WorkCard>
               <WorkCard
@@ -151,7 +148,7 @@ const Home = () => {
                 title="Benny's Fish and Chips"
                 description="Website developed for a local fish and chip shop. Built using React and Tailwind."
                 >
-                <SkillList skills={["React"]} colours={["green"]} />
+                <SkillList skills={["React"]} colours={["orange"]} />
               </WorkCard>
             </WorkGroupCard>
 
@@ -170,42 +167,42 @@ const Home = () => {
                 title="EmissionIQ"
                 description="Gamified iOS app for tracking carbon emissions. Level up, achieve trophies and more."
                 >
-                <SkillList skills={["Swift", "SwiftUI"]} colours={["primary-blue", "green"]} />
+                <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="budgets.png"
                 title="Clear Budgets"
                 description="Budgeting iOS app for tracking expenses, managing subscriptions and more."
                 >
-                <SkillList skills={["Swift", "SwiftUI"]} colours={["primary-blue", "green"]} />
+                <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="weather.jpeg"
                 title="54633°"
-                description="Hyperlocal iOS weather app for iOS, iPadOS and MacOS. Built using SwiftUI and the Apple Weather API."
+                description="Hyperlocal weather app for iOS, iPadOS and MacOS. Built using SwiftUI and the Apple Weather API."
                 >
-                <SkillList skills={["Swift", "SwiftUI"]} colours={["primary-blue", "green"]} />
+                <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="personal-bests.jpeg"
                 title="Personal Bests"
                 description="Progress tracking iOS app for tracking weight lifting. Built using Swift and the SwiftData framework."
                 >
-                <SkillList skills={["Swift", "SwiftUI"]} colours={["primary-blue", "green"]} />
+                <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="shaker-gradient.jpg"
                 title="Gradient Shaker"
                 description="Shake to Generate! - Gradient generator for iOS. Built using Swift and SwiftUI with iCloud Sync."
                 >
-                <SkillList skills={["Swift", "SwiftUI"]} colours={["primary-blue", "green"]} />
+                <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="speed0.jpg"
                 title="SPEED0"
                 description="Route between locations, track average speed and change tracks. Built using Swift and SwiftUI."
                 >
-                <SkillList skills={["Swift", "SwiftUI"]} colours={["primary-blue", "green"]} />
+                <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
             </WorkGroupCard>
 

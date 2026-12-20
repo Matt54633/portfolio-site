@@ -1,7 +1,7 @@
 const ContactCard = ({ icon, title, href }) => {
   return (
     <a href={href} target="blank" className="w-full">
-      <div className="flex items-center gap-2 rounded-2xl border-2 border-transparent bg-medium-grey p-3 transition hover:border-light-grey">
+      <div className="flex items-center gap-2 rounded-xl border-2 border-transparent bg-medium-grey p-3 transition hover:border-light-grey">
         <div className="w-12">
           <img
             src={`/${icon}`}

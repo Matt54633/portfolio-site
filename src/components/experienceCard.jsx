@@ -1,6 +1,6 @@
 const ExperienceCard = ({ company, jobTitle, datePeriod, icon, children }) => {
   return (
-    <div className="flex w-full flex-col gap-4 rounded-2xl border-2 border-transparent bg-medium-grey p-3 transition hover:border-light-grey">
+    <div className="flex w-full flex-col gap-4 rounded-xl border-2 border-transparent bg-medium-grey p-3 transition hover:border-light-grey">
       <div className="flex flex-row items-center gap-4">
         <div className="w-12">
           <img

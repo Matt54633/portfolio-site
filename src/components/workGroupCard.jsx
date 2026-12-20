@@ -1,7 +1,7 @@
 const WorkGroupCard = ({ title, image, children }) => {
   return (
     <div className="flex flex-col gap-5">
-      <div className="flex flex-row items-center gap-4 bg-medium-grey p-3 rounded-2xl border-2 border-transparent transition hover:border-light-grey">
+      <div className="flex flex-row items-center gap-4 bg-medium-grey p-3 rounded-xl border-2 border-transparent transition hover:border-light-grey">
         <img
           src={`/${image}`}
           alt="Work Group Icon"
