@@ -25,10 +25,12 @@ const Home = () => {
 
         <Section title="About Me">
           <p className="font-medium">
-            Hey! I'm a Software Engineer based in the UK, passionate about building innovative
-            applications. With experience as both a web developer and a software engineer, I work
-            with a wide range of technologies, including Node.js, Stencil.js, React,
-            Swift, AWS, C#, and Web Components.
+            As an ambitious software engineer with professional experience at both enterprises and
+            start-ups, I bring experience in full-stack development, cloud engineering and agentic
+            workflows. My knowledge of building scalable and secure applications enables me to adapt
+            to new technologies and to deliver robust and impactful solutions. I am also adept at
+            implementing agentic processes into development practices to enable teams to develop
+            efficiently and safely using AI.
           </p>
         </Section>
       </div>
@@ -36,47 +38,47 @@ const Home = () => {
       <div ref={skillsRef}>
         <Section title="Skills">
           <SkillList
-          skills={[
-            "C#",
-            "TypeScript",
-            "JavaScript",
-            "Swift",
-            "Python",
-            "SQL",
-            "HTML",
-            "CSS",
-            "AWS",
-            ".NET",
-            "React",
-            "Web Components",
-            "MSSQL",
-            "Node.js",
-            "Firebase",
-            "Splunk",
-            "SDD",
-            "ADLC",
-          ]}
-          colours={[
-            "primary-blue",
-            "primary-blue",
-            "primary-blue",
-            "primary-blue",
-            "primary-blue",
-            "green",
-            "green",
-            "green",
-            "orange",
-            "orange",
-            "orange",
-            "orange",
-            "orange",
-            "orange",
-            "orange",
-            "orange",
-            "pink",
-            "pink",
-          ]}
-        />
+            skills={[
+              "C#",
+              "TypeScript",
+              "JavaScript",
+              "Swift",
+              "Python",
+              "SQL",
+              "HTML",
+              "CSS",
+              "AWS",
+              ".NET",
+              "React",
+              "Web Components",
+              "MSSQL",
+              "Node.js",
+              "Firebase",
+              "Splunk",
+              "SDD",
+              "ADLC"
+            ]}
+            colours={[
+              "primary-blue",
+              "primary-blue",
+              "primary-blue",
+              "primary-blue",
+              "primary-blue",
+              "green",
+              "green",
+              "green",
+              "orange",
+              "orange",
+              "orange",
+              "orange",
+              "orange",
+              "orange",
+              "orange",
+              "orange",
+              "pink",
+              "pink"
+            ]}
+          />
         </Section>
       </div>
 
@@ -136,18 +138,13 @@ const Home = () => {
               <WorkCard
                 image="mcmsw-crm.png"
                 title="MCMSW CRM"
-                description="Bespoke customer relationship management system with automated document generation and invoicing. "
-                >
-                <SkillList
-                  skills={["React", "Firebase"]}
-                  colours={["orange", "orange"]}
-                />
+                description="Bespoke customer relationship management system with automated document generation and invoicing. ">
+                <SkillList skills={["React", "Firebase"]} colours={["orange", "orange"]} />
               </WorkCard>
               <WorkCard
                 image="bennys.png"
                 title="Benny's Fish and Chips"
-                description="Website developed for a local fish and chip shop. Built using React and Tailwind."
-                >
+                description="Website developed for a local fish and chip shop. Built using React and Tailwind.">
                 <SkillList skills={["React"]} colours={["orange"]} />
               </WorkCard>
             </WorkGroupCard>
@@ -165,47 +162,40 @@ const Home = () => {
               <WorkCard
                 image="emissionIQ.png"
                 title="EmissionIQ"
-                description="Gamified iOS app for tracking carbon emissions. Level up, achieve trophies and more."
-                >
+                description="Gamified iOS app for tracking carbon emissions. Level up, achieve trophies and more.">
                 <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="budgets.png"
                 title="Clear Budgets"
-                description="Budgeting iOS app for tracking expenses, managing subscriptions and more."
-                >
+                description="Budgeting iOS app for tracking expenses, managing subscriptions and more.">
                 <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="weather.jpeg"
                 title="54633°"
-                description="Hyperlocal weather app for iOS, iPadOS and MacOS. Built using SwiftUI and the Apple Weather API."
-                >
+                description="Hyperlocal weather app for iOS, iPadOS and MacOS. Built using SwiftUI and the Apple Weather API.">
                 <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="personal-bests.jpeg"
                 title="Personal Bests"
-                description="Progress tracking iOS app for tracking weight lifting. Built using Swift and the SwiftData framework."
-                >
+                description="Progress tracking iOS app for tracking weight lifting. Built using Swift and the SwiftData framework.">
                 <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="shaker-gradient.jpg"
                 title="Gradient Shaker"
-                description="Shake to Generate! - Gradient generator for iOS. Built using Swift and SwiftUI with iCloud Sync."
-                >
+                description="Shake to Generate! - Gradient generator for iOS. Built using Swift and SwiftUI with iCloud Sync.">
                 <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
               <WorkCard
                 image="speed0.jpg"
                 title="SPEED0"
-                description="Route between locations, track average speed and change tracks. Built using Swift and SwiftUI."
-                >
+                description="Route between locations, track average speed and change tracks. Built using Swift and SwiftUI.">
                 <SkillList skills={["Swift"]} colours={["primary-blue"]} />
               </WorkCard>
             </WorkGroupCard>
-
           </div>
         </Section>
       </div>
